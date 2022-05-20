@@ -9,3 +9,28 @@ En JavaScript podemos declarar una variable usando tres palabras reservadas que 
 * `const` permite declarar una variable (constante) cuyo valor no puede cambiar durante el transcurso del script.
 
 Se puede declarar una variable con el mismo nombre que una ya definida si la misma pertenece a otro ámbito (_scope_); por ejemplo dentro de una estructura de control o dentro de una función. 
+
+## Funciones
+
+Podemos declarar funciones como es habitual utilizando la palabra reservada `function` seguida del nombre, la lista de parámetros entre paréntesis y las llaves como vemos a continuación.
+
+```javascript
+function sumar(a, b) {
+    return a + b
+}
+
+let suma = sumar(10, 20)
+console.log(suma)
+}
+```
+
+Sin embargo lo habitual es usar las funciones de flecha que nos permiten reducir el código declarándola por medio de una constante como vemos a continuación:
+
+```javascript
+const sumar = (a, b) => {
+    return a + b
+}
+
+let suma = sumar(10, 20)
+console.log(suma)
+```
