@@ -34,3 +34,5 @@ const sumar = (a, b) => {
 let suma = sumar(10, 20)
 console.log(suma)
 ```
+
+Si el cuerpo de una función de flecha es solo una sentencia, podemos obviar las llaves y el return quedando entonces `const sumar = (a, b) => a + b`.
