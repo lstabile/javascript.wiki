@@ -39,7 +39,7 @@ Si el cuerpo de una función de flecha es solo una sentencia, podemos obviar las
 
 ## Template String
 
-Permite dentro de un String incluir código JavaScript. Para eso el String debe estar entre comillas ` y el código JavaScript entre ${} como vemos a continuación:
+Permite dentro de un String incluir código JavaScript. Para eso el String debe estar entre comillas invertidas ` y el código JavaScript entre ${} como vemos a continuación:
 
 ```javascript
 const mensaje = (a) => `el número más 1 es ${a + 1}.`
