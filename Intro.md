@@ -47,3 +47,35 @@ const mensaje = (a) => `el número más 1 es ${a + 1}.`
 console.log(mensaje(1))
 ```
 
+## Objetos
+
+Se declaran entre llaves y dentro de las mismas colocamos las distintas propiedades. Además podemos acceder a las propiedades de los objetos por medio de un punto. Podemos incluso agregar propiedades fuera de la definición del objeto asignándole a la nueva propiedad, accedido por punto un valor. Ejemplo:
+
+```javascript
+const mascota = {
+    nombre: 'Tom',
+    edad: 10,
+    vivo: true
+}
+
+console.log(`El nombre de la mascota es: ${mascota.nombre}`)
+
+mascota.id = 1
+
+console.log(mascota)
+```
+
+Otra funcionalidad interesante que tiene JavaScript es la estructuración de objetos. Esto sirve para definir varias variables con datos del objeto. Por ejemplo:
+
+```javascript
+const mascota = {
+    nombre: 'Tom',
+    edad: 10,
+    vivo: true,
+    hermanos: ['rafiki', 'simba']
+}
+
+const {nombre, edad, hermanos} = mascota
+console.log(`La mascota ${nombre} de ${edad} años tiene ${hermanos.length} hermanos`)
+```
+
