@@ -35,4 +35,5 @@ let suma = sumar(10, 20)
 console.log(suma)
 ```
 
-Si el cuerpo de una función de flecha es solo una sentencia, podemos obviar las llaves y el return quedando entonces `const sumar = (a, b) => a + b`.
+Si el cuerpo de una función de flecha es solo una sentencia, podemos obviar las llaves y el return quedando entonces `const sumar = (a, b) => a + b`. En las funciones en general podemos especificar que si no nos pasan cierto parámetro tome un valor por defecto, que lo indicamos por medio de una asignación en la definición. Por ejemplo `const sumar = (a, b = 1) => a + b`, lo que quiere decir que si la función recibe solo un parámetro, `b` valdrá `1`. 
+
