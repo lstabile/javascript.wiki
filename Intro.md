@@ -79,3 +79,18 @@ const {nombre, edad, hermanos} = mascota
 console.log(`La mascota ${nombre} de ${edad} años tiene ${hermanos.length} hermanos`)
 ```
 
+## Fetch API
+
+Proporciona una interfaz JavaScript para acceder y manipular partes del canal HTTP, tales como peticiones y respuestas. También provee un método global `fetch()` que proporciona una forma fácil de obtener recursos de forma asíncrona por la red. En el ejemplo de abajo, por medio de `fetch()` nos traemos de la api de Pokemon todos los pockemones. Como `fetch()` devuelve una promesa, la misma debe tratarse con `.then()` y `catch()`. En primer lugar recibimos el resultado en el parámetro `res` y devolvemos un objeto a partir del json por medio de la función `json()`. El siguiente `then()` lo que hace es recibir el objeto de arriba en el parámetro `data` y por cada uno imprimir en consola el nombre del pokemon. Finalmente, en caso de que ocurra un error en la promesa, imprimimos el mismo cuando es capturado por `catch()`.
+
+```javascript
+fetch('https://pokeapi.co/api/v2/pokemon/')
+    .then( res => res.json() )
+    .then(data => { 
+        data.results.forEach(element => { 
+            console.log(element.name)
+        })
+    })
+    .catch(error => console.log(error) )
+```
+
