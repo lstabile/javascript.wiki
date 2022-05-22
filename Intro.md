@@ -94,3 +94,7 @@ fetch('https://pokeapi.co/api/v2/pokemon/')
     .catch(error => console.log(error) )
 ```
 
+En caso de que estemos corriendo el código con node debemos instalar `node-fetch` con `npm install node-fetch`, incluir en el archivo package.json `"type": "module"` y agregar `import fetch from 'node-fetch'`.
+
+
+
