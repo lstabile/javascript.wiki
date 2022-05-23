@@ -143,9 +143,7 @@ obtenerPokemones()
 
 ## Filter
 
-`filter()` crea un nuevo array con todos los elementos que cumplen con cierta condición. 
-
-
+`filter()` crea un nuevo array con todos los elementos que cumplen con cierta condición. Por ejemplo el elemento cuyo nombre es 'bulbasaur' sería `const arrayData = data.results.filter( poke => poke.name === 'bulbasaur' )`
 
 
 
