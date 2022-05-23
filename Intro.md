@@ -97,6 +97,28 @@ fetch('https://pokeapi.co/api/v2/pokemon/')
 En caso de que estemos corriendo el código con node debemos instalar `node-fetch` con `npm install node-fetch`, incluir en el archivo package.json `"type": "module"` y agregar `import fetch from 'node-fetch'`. Luego simplemente lo corremos con `node index.js` o desde Visual Studio Code con `Control` + `Option` + `n`.
 
 
+## Async Await
+
+La declaración de una función como `async` la define como asíncrona. Por otro lado el `await` lo vamos a poder usar dentro de una función asíncrona. El código de abajo es equivalente al de arriba salvo que este es más legible. 
+
+```javascript
+const obtenerPokemones = async () => {
+    try {
+        const res = await fetch('https://pokeapi.co/api/v2/pokemon/')
+        const data = await res.json()
+        data.results.forEach(
+            element => {
+                console.log(element.name)
+            }
+        )
+
+    } catch (error) {
+        console.log(error)
+    }
+}
+
+obtenerPokemones()
+``` 
 
 
 
