@@ -120,5 +120,33 @@ const obtenerPokemones = async () => {
 obtenerPokemones()
 ``` 
 
+## Map
+
+La función `map()` crea un nuevo array poblado con los resultados de invocar a la función de flecha pasada como parámetro a cada elemento del array donde se invoca. Por ejemplo `const arrayData = data.results.map(poke => poke.name)` en este caso dado el array de Pokemones lo que hace por cada uno es quedarse con el nombre y devolverlo en un array que llamamos `ArrayData`. Si lo aplicamos al ejemplo que estamos viendo quedaría:
+
+```javascript
+const obtenerPokemones = async () => {
+    try {
+        const res = await fetch('https://pokeapi.co/api/v2/pokemon/')
+        const data = await res.json()
+        const arrayData = data.results.map(poke => poke.name)
+        
+        console.log(arrayData)
+
+    } catch (error) {
+        console.log(error)
+    }
+}
+
+obtenerPokemones()
+```
+
+## Filter
+
+`filter()` crea un nuevo array con todos los elementos que cumplen con cierta condición. 
+
+
+
+
 
 
